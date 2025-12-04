@@ -1,6 +1,6 @@
 # C Fundamentals Exercises
 
-A structured and comprehensive collection of practical exercises designed to build a strong foundation in the C programming language.  
+A structured and comprehensive collection of practical exercises designed to build a strong foundation in the C programming language developed during Infinity Labs' **Cyber Research** program.  
 The repository includes topics ranging from basic expressions, pointers, arrays, and functions — all the way to file handling, bitwise operations, structs, and even assembly.
 
 ---
